@@ -65,4 +65,5 @@ Mostly GIS.
 * [Central Florida GIS](http://www.cfgis.org/Clearinghouse.aspx)
 * [data.world](https://data.world/)
 * [data.gov](https://www.data.gov/)
+* [Gun Violence Archive](http://www.gunviolencearchive.org/reports), a meta-report from news-reports because no gov agency collects this.
 
