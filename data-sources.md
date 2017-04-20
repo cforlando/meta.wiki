@@ -67,3 +67,7 @@ Mostly GIS.
 * [data.gov](https://www.data.gov/)
 * [Gun Violence Archive](http://www.gunviolencearchive.org/reports), a meta-report from news-reports because no gov agency collects this.
 * **[CfA list](https://github.com/caesar0301/awesome-public-datasets)**
+
+## browser extensions
+
+* [RECAP](https://free.law/recap/), a PACER cache.
